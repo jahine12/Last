@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hello, Before We Say Goodbye</title>
+<style>
+:root{color-scheme:dark;--bg:#0a0c11;--panel:#141923;--line:#2a3345;--blue:#8fa6c9;--text:#e3e6ed;--paper:#d9dde6;--ink:#1c2230}
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;background:radial-gradient(ellipse at 50% -10%,#1d2a42,var(--bg) 65%) fixed var(--bg);color:var(--text);font:18px/1.7 "Iowan Old Style",Palatino,Georgia,serif}
+[hidden]{display:none!important}
+nav{display:flex;justify-content:center;gap:12px;padding:20px}
+nav button{width:44px;height:24px;background:none;border:0;border-bottom:2px solid var(--line);cursor:pointer}
+nav button[aria-current]{border-color:var(--blue);box-shadow:0 8px 10px -8px var(--blue)}
+nav button:disabled{opacity:.4;cursor:default}
+main{max-width:860px;margin:auto;padding:16px 20px 110px;text-align:center}
+section{animation:in 1.2s ease}
+@keyframes in{from{opacity:0;transform:translateY(10px)}}
+h1,h2{font-weight:400;line-height:1.25}
+h1{font-size:clamp(2.2rem,7vw,3.8rem);margin-top:20vh}
+h2{font-size:clamp(1.7rem,5vw,2.4rem);margin-bottom:32px}
+.sub{color:var(--blue);font-style:italic;margin:20px 0}
+.btn{font:inherit;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:30px;padding:8px 28px;margin-top:28px;cursor:pointer;transition:.4s}
+.btn:hover{border-color:var(--blue);box-shadow:0 0 24px #8fa6c944}
+.photos{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.photo{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:10px;height:440px;cursor:zoom-in;transition:.4s}
+.photo:hover{transform:translateY(-4px);box-shadow:0 12px 36px #8fa6c933}
+.photo img{width:100%;height:100%;object-fit:contain;border-radius:8px}
+dialog{margin:auto;background:none;border:0;max-width:96vw;max-height:96vh;text-align:center}
+dialog::backdrop{background:#05070bee}
+dialog img{max-width:92vw;max-height:80vh}
+#envelope{position:relative;display:block;width:min(320px,85vw);aspect-ratio:3/2;margin:40px auto;background:#252e40;border:1px solid var(--line);border-radius:8px;cursor:pointer;perspective:800px;animation:float 5s ease-in-out infinite}
+#envelope::before{content:"";position:absolute;inset:0;background:#2c364a;clip-path:polygon(0 0,50% 55%,100% 0,100% 100%,0 100%)}
+.flap{position:absolute;inset:0 0 40%;background:#364259;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .9s}
+.seal{position:absolute;top:52%;left:50%;width:30px;height:30px;margin:-15px;border-radius:50%;background:var(--blue);box-shadow:0 0 20px var(--blue);transition:.4s}
+.open .flap{transform:rotateX(180deg)}
+.open .seal{opacity:0}
+@keyframes float{50%{transform:translateY(-7px)}}
+#letter{background:var(--paper);color:var(--ink);text-align:left;white-space:pre-wrap;padding:clamp(22px,6vw,56px);border-radius:6px;max-width:680px;margin:auto;animation:in 1.2s ease}
+#music{position:fixed;right:16px;bottom:16px;margin:0;font-size:15px;padding:4px 18px}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+@media(max-width:620px){.photos{grid-template-columns:1fr}h1{margin-top:12vh}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<nav aria-label="Progress">
+  <button aria-label="Section 1" aria-current="step"></button>
+  <button aria-label="Section 2" disabled></button>
+  <button aria-label="Section 3" disabled></button>
+</nav>
+<main>
+  <section>
+    <h1>Hello, Before We Say Goodbye</h1>
+    <p class="sub">Some memories deserve a place, even after goodbye.</p>
+    <button class="btn next">Continue</button>
+  </section>
+
+  <section hidden>
+    <h2>Important Things to Me</h2>
+    <div class="photos">
+      <button class="photo"><img src="memory-hands.jpg" alt="Two hands side by side with pink and blue doodles"></button>
+      <button class="photo"><img src="memory-note.jpg" alt="A note about Someone"></button>
+    </div>
+    <button class="btn next">Continue</button>
+  </section>
+
+  <section hidden>
+    <h2>A Letter</h2>
+    <button id="envelope" aria-label="Open the letter"><span class="flap"></span><span class="seal"></span></button>
+    <article id="letter" tabindex="-1" hidden>Dear Nabila
+
+I think this is the last letter from me to you. At first I want to thank you very much for staying with me for this long. You’ve always been special to me and always will. I want to tell you again that you will be always loved by me and I care about you. I always like to call you pretty little Princess.
+
+Anyways, since you asked me to end this, i want to respect your decision this time. I'm really sorry for acting so immature and childish earlier. I tried to force you to stay and that was a mistake. I'm really sorry for that. I should have known that i can't force someone to stay if she doesn’t want to stay. I request you to not blame yourself anymore,okay? there is no need for that. I felt hurt for a while and thats okay. I'm fine now. I have no complaints about you, I'm not mad or upset.
+
+I'm also sorry for you that you met someone like me and I wasted so much valuable time of you. I just increased your sadness even more and i regret it. I'm incredibly sorry for making your year worse, i hope the next year becomes better for you without me. I know sorry Isn't enough but thats all i have. Happy early new year.
+
+I promise this person wont bother you ever again. Please kindly remove me from your friendlist or block me.You should also break the streak so you will be able to forget me faster. I will remove too, i dont want your friendlist to have a loser like me. I'll be happier if it makes you feel better.
+
+I'm making this site as the last one, i wont turn it off, I'm adding two important photos to me in this site. I had made a note about you so i dont forget anything about you. I think i wont need it anymore. I'm okay, you don't need to worry about me.
+
+At last, i want to say honestly, You're really a good girl, You're beautiful, honest, hardworking, cute and caring. I'm proud of you.I wish and pray for the best of you and wish for your bright future. The best part of this year was you. Don't ever forget to give yourself the main priority and take care, like a good girl^^.
+
+Good Bye, Nabila
+
+- Your Jayy
+  28/12/2026</article>
+  </section>
+</main>
+
+<dialog><img alt=""><br><button class="btn">Close</button></dialog>
+<audio id="bgm" src="bgm.mp3" loop preload="auto"></audio>
+<button id="music" class="btn">Play music</button>
+
+<script>
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const sections = $$('section'), dots = $$('nav button');
+let reached = 0;
+
+// Sections unlock one at a time
+function show(i) {
+  reached = Math.max(reached, i);
+  sections.forEach((s, n) => s.hidden = n !== i);
+  dots.forEach((d, n) => {
+    d.disabled = n > reached;
+    n === i ? d.setAttribute('aria-current', 'step') : d.removeAttribute('aria-current');
+  });
+  scrollTo(0, 0);
+}
+dots.forEach((d, i) => d.onclick = () => show(i));
+$$('.next').forEach((b, i) => b.onclick = () => show(i + 1));
+
+// Lightbox
+const box = $('dialog'), big = box.querySelector('img');
+$$('.photo').forEach(p => p.onclick = () => {
+  const img = p.querySelector('img');
+  big.src = img.src; big.alt = img.alt;
+  box.showModal();
+});
+box.onclick = e => { if (e.target !== big) box.close(); };
+
+// Envelope
+$('#envelope').onclick = e => {
+  const env = e.currentTarget;
+  env.classList.add('open');
+  setTimeout(() => { env.hidden = true; $('#letter').hidden = false; $('#letter').focus({preventScroll: true}); }, 1100);
+};
+
+// Music: try autoplay, otherwise start on the first interaction
+const audio = $('#bgm'), music = $('#music');
+audio.volume = .5;
+const play = () => audio.play().catch(() => {});
+audio.onplay = () => music.textContent = 'Pause music';
+audio.onpause = () => music.textContent = 'Play music';
+music.onclick = () => audio.paused ? play() : audio.pause();
+play();
+document.addEventListener('click', e => { if (e.target !== music && audio.paused) play(); }, {once: true});
+</script>
+</body>
+</html>
